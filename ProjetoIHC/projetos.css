@@ -1,0 +1,27 @@
+.projetos {
+    padding: 4rem 0;
+}
+
+.projetos h2 {
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+}
+
+.projeto-item {
+    background-color: #f8fafc;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #fbbf24;
+    border-radius: 0 8px 8px 0;
+}
+
+.projeto-item h3 {
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+.projeto-item p {
+    line-height: 1.8;
+}

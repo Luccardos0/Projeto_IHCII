@@ -1,0 +1,94 @@
+.projetos {
+    padding: 4rem 0;
+}
+
+.projetos h2 {
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+}
+
+.projeto-item {
+    background-color: #f8fafc;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #fbbf24;
+    border-radius: 0 8px 8px 0;
+}
+
+.projeto-item h3 {
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+.projeto-item p {
+    line-height: 1.8;
+}
+
+.projeto-item {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* Imagem inteira sem cortar */
+.projeto-imagem {
+    width: 100%;
+    height: 250px;
+    object-fit: contain; /* Mude de 'cover' para 'contain' */
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+/* Ou diretamente nas imagens */
+.projeto-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain; /* Mostra a imagem inteira */
+    margin-bottom: 1.5rem;
+}
+
+.projeto-item h3 {
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.projeto-item p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Para a legenda das fotos - texto maior e preto */
+.foto-legenda {
+    font-size: 1.3rem; /* Aumenta o tamanho da fonte */
+    color: #000000; /* Texto preto */
+    font-weight: 600; /* Deixa um pouco mais grossa */
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* Ou se estiver usando a classe projeto-item para as legendas */
+.projeto-item p {
+    font-size: 1.3rem; /* Aumenta o tamanho */
+    color: #000000; /* Muda para preto */
+    font-weight: 500; /* Peso médio */
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Se você tem uma classe específica para legendas de fotos */
+.legenda-foto {
+    font-size: 1.4rem;
+    color: #000;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}

@@ -1,0 +1,82 @@
+.banner {
+    background: linear-gradient(135deg, #fbbf24 0%, #fbbf24 100%);
+    color: #1e3a8a;
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f7f1b7;
+    color: #1e3a8a;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #f59e0b;
+}
+
+.sobre {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.sobre h2 {
+    color: #1e3a8a;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.sobre p {
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    font-size: 1.1rem;
+}
+
+.destaques {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.destaque {
+    flex: 1;
+    min-width: 250px;
+    background: linear-gradient(135deg, #22a6ed 0%, #79c0fb 100%);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.destaque h3 {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+p {
+    text-align: justify;
+    text-justify: inter-word; 
+}
+
+.projeto-item {
+    background-color: #f8fafc;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #fbbf24;
+    border-radius: 0 8px 8px 0;
+}
